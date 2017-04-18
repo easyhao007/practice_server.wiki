@@ -5,5 +5,5 @@
 
 easyhao 2017.04.16
 
-[RTMP-流的分块]:https://github.com/easyhao007/practice_server/wiki/RTMP-流的分块
-[RTMP-消息格式]:https://github.com/easyhao007/practice_server/wiki/RTMP-消息格式
+[RTMP-流的分块]:https://github.com/easyhao007/practice_server/wiki/rtmp/RTMP-流的分块
+[RTMP-消息格式]:https://github.com/easyhao007/practice_server/wiki/rtmp/RTMP-消息格式
