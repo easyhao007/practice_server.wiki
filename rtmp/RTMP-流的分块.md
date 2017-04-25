@@ -50,10 +50,10 @@ RTMP块流中的时间戳是用整数表示的，以毫秒为单位的相对时�
     消息流ID可以是任何的值。被复用到相同的块流的消息流依靠其消息ID来解复用。除此之外，对于RTMP块流协议来说，这个值是不透明的。这个值在块头中占4个字节，并且使用小字节序。
     
 ## 4.1 消息格式的图示
-![](https://github.com/easyhao007/practice_server/wiki/pic/message_format.jpg)</br>
+![](https://raw.githubusercontent.com/wiki/easyhao007/practice_server/rtmp/pic/message_format.jpg)</br>
 ps:图片来自网络
 ## 4.2 抓包看消息
-![](./pic/message_sample.png)</br>
+![](https://raw.githubusercontent.com/wiki/easyhao007/practice_server/rtmp/pic/message_sample.png)</br>
 
 # 5. 握手（Handshake）
  一个RTMP连接以握手开始。这里的握手和其他协议的握手不一样。这里的握手由三个固定大小的块组成，而不是可变大小的块加上头。
@@ -67,7 +67,7 @@ ps:图片来自网络
 6. 服务端在发送任何数据之前必须等待接收C2。
 
 ### 5.1.1 抓包看
-![](./pic/handshake_dump.png)</br>
+![](https://raw.githubusercontent.com/wiki/easyhao007/practice_server/rtmp/pic/handshake_dump.png)</br>
 
 ## 5.2 C0和C1的消息格式（C0 and S0 Format）
 C0和S0是单独的一个字节 。
@@ -81,7 +81,7 @@ C0和S0是单独的一个字节 。
 - version：8位</br>
     在C0中这个字段表示客户端要求的RTMP版本 。在S0中这个字段表示服务器选择的RTMP版本。本规范所定义的版本是3；0-2是早期产品所用的，已被丢弃；4-31保留在未来使用 ；32-255不允许使用 （为了区分其他以某一字符开始的文本协议）。如果服务无法识别客户端请求的版本，应该返回3 。客户端可以选择减到版本3或选择取消握手。
 ### 5.2.1 抓包看
-![](./pic/handshake_c0.jpg)
+![](https://raw.githubusercontent.com/wiki/easyhao007/practice_server/rtmp/pic/handshake_c0.jpg)
 ## 5.3 C1和S1消息格式(C1 and S1 Format)
 C1和S1消息有1536字节长，由下列字段组成。
 ```$xslt
@@ -132,7 +132,7 @@ C2和S2消息有1536字节长。只是S1和C1的回复。本消息由下列字�
     每个对等端可以用时间和时间2字段中的时间戳来快速地估计带宽和延迟。但这样做可能并不实用。
      
 ## 5.5 握手示意图
-![](./pic/handshake_pic.png)
+![](https://raw.githubusercontent.com/wiki/easyhao007/practice_server/rtmp/pic/handshake_pic.png)
 
 下表描述握手中的状态机</br>
 
