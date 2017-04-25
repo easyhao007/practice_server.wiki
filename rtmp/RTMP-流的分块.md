@@ -50,7 +50,7 @@ RTMP块流中的时间戳是用整数表示的，以毫秒为单位的相对时�
     消息流ID可以是任何的值。被复用到相同的块流的消息流依靠其消息ID来解复用。除此之外，对于RTMP块流协议来说，这个值是不透明的。这个值在块头中占4个字节，并且使用小字节序。
     
 ## 4.1 消息格式的图示
-![](./pic/message_format.jpg)</br>
+![](https://github.com/easyhao007/practice_server/wiki/pic/message_format.jpg)</br>
 ps:图片来自网络
 ## 4.2 抓包看消息
 ![](./pic/message_sample.png)</br>
