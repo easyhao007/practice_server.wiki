@@ -4,7 +4,7 @@
 - [[RTMP-消息格式 | RTMP-消息格式]]
 ## ffmpeg 学习
 - [[FFMPEG_C | ffmpeg.c 学习]]
-- [[FFMPEG_TIME | ffmpeg时间戳]]
+- [[ffmpeg时间戳 | ffmpeg时间戳]]
 
 
 easyhao 2017.04.16
